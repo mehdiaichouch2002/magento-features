@@ -10,7 +10,7 @@
     },
     "require-dev": {
         "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
-        "magento/magento-coding-standard": "^41",
+        "magento/magento-coding-standard": "^42",
         "phpstan/phpstan": "^2.1"
     },
     "config": {
